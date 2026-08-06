@@ -26,12 +26,12 @@
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="meta">ScreenTimeGuard &nbsp;·&nbsp; Last updated: May 2026</p>
+  <p class="meta">ScreenTimeGuard &nbsp;·&nbsp; Last updated: August 2026</p>
 
   <p>ScreenTimeGuard ("the app", "we") is a Screen Time management app for iPhone. This policy explains what information is handled when you use the app.</p>
 
   <h2>Data collected and where it stays</h2>
-  <p>ScreenTimeGuard stores all of your data <strong>on your device only</strong>. Nothing you configure — your app groups, schedules, unlock history, or settings — is transmitted to any server we operate or any third party.</p>
+  <p>ScreenTimeGuard has no servers and no user accounts. Your app groups, schedules, unlock history, and settings are stored <strong>on your device</strong>, and none of it is transmitted to any server we operate or to any third party. The one exception is a backup of your setup saved to your own iCloud account, described in its own section below.</p>
   <p>Specifically, the app stores the following in a private, encrypted iOS app group container shared only among ScreenTimeGuard's own extensions on your device:</p>
   <ul>
     <li>The list of app groups you have created and the apps included in each</li>
@@ -40,7 +40,11 @@
     <li>Your in-app preferences</li>
     <li>Your subscription status (verified locally via StoreKit; no account is created)</li>
   </ul>
-  <p>This data is included in iCloud Backup and iTunes/Finder backups if you have those features enabled, because it resides in a standard iOS App Group container. We have no access to your backups.</p>
+  <h2>iCloud backup of your setup</h2>
+  <p>So that reinstalling the app — or moving to a new iPhone — does not cost you your configuration, ScreenTimeGuard saves a copy of your <strong>app groups, schedules, and preferences</strong> to your own iCloud account, using Apple's iCloud key-value storage. This is the only information of yours that leaves your device.</p>
+  <p>It goes to Apple's iCloud under your own Apple Account and nowhere else. <strong>We cannot read it.</strong> It is not sent to us or to any third party, and there is no account, server, or dashboard on our side from which it could be viewed.</p>
+  <p>Deliberately left out of that copy: your unlock session history, emergency-unlock timestamps, insights, and diagnostics. Those stay on your device only.</p>
+  <p>Separately, your on-device data is also included in iCloud Backup and iTunes/Finder backups if you have those features enabled, because it resides in a standard iOS App Group container. We have no access to your backups.</p>
 
   <h2>Screen Time and Family Controls</h2>
   <p>ScreenTimeGuard uses Apple's Family Controls and ManagedSettings frameworks to block apps. These frameworks operate entirely within Apple's own Screen Time system on your device. We do not receive, store, or transmit any information about which specific apps you block or how long you use them.</p>
@@ -58,7 +62,8 @@
   <p>ScreenTimeGuard is intended for use by adults who want to manage their own screen time. We do not knowingly collect personal information from children under 13.</p>
 
   <h2>Data retention and deletion</h2>
-  <p>Because all data lives on your device, you can delete it at any time by deleting the app from your iPhone. All associated data in the app group container is removed automatically by iOS when you delete the app.</p>
+  <p>Deleting the app from your iPhone removes everything stored on the device: iOS deletes the app group container and all of its contents automatically.</p>
+  <p>The iCloud copy of your setup described above is <strong>not</strong> removed by deleting the app — that is exactly what lets a reinstall restore your groups and schedules. It remains in your own iCloud account until you turn off iCloud for ScreenTimeGuard in iOS Settings (under your Apple Account → iCloud), or sign out of iCloud on the device. We cannot delete it on your behalf, because we have no access to it.</p>
 
   <h2>Changes to this policy</h2>
   <p>If we make material changes, we will update the "Last updated" date at the top of this page. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
